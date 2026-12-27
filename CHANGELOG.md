@@ -1,5 +1,9 @@
 # Change Log
 
+## [v0.0.2] - 27.12.2026
+### Changed
+* Added support of Go 1.27.5
+
 ## [v0.0.1] - 09.06.2025
 ### Added
 * Repository initial - cloned and modified from [lib-postgres](https://github.com/crypto-bundle/bc-wallet-common-lib-postgres)

@@ -14,7 +14,12 @@ func (s *defaultLogBuilder) NewSlogNamedLoggerEntry(named string, fields ...any)
 	return slog.Default().WithGroup(named).With(fields...)
 }
 func (s *defaultLogBuilder) NewSlogLoggerEntryWithFields(fields ...slog.Attr) *slog.Logger {
-	return slog.Default().With(fields)
+	args := make([]any, len(fields))
+	for i, field := range fields {
+		args[i] = field
+	}
+
+	return slog.Default().With(args...)
 }
 
 func NewDefaultSQLiteLoggerBuilder() *defaultLogBuilder {
