@@ -8,7 +8,7 @@ run:
   # Timeout for analysis. In v2 the default is disabled (0), the previous
   # 5m limit from the v1 configuration is kept.
   timeout: 5m
-  go: "1.23"
+  go: "1.27"
   build-tags:
     - mytag
   modules-download-mode: readonly
